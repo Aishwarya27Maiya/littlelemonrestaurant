@@ -8,7 +8,7 @@ import {BrowserRouter} from "react-router-dom";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/littlelemonrestaurant">
     <ScrollToHash />
       <div className='top-section'>
         <div className='container top-content'>
