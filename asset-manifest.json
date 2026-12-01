@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/littlelemonrestaurant/static/css/main.4308fef7.css",
-    "main.js": "/littlelemonrestaurant/static/js/main.75902719.js",
+    "main.js": "/littlelemonrestaurant/static/js/main.de6e5e45.js",
     "static/js/453.4655f5a6.chunk.js": "/littlelemonrestaurant/static/js/453.4655f5a6.chunk.js",
     "static/media/Mario and Adrian A.jpg": "/littlelemonrestaurant/static/media/Mario and Adrian A.7f44c6d6e341a27d14b3.jpg",
     "static/media/bruchetta.svg": "/littlelemonrestaurant/static/media/bruchetta.29ea078fea3d3120ed22402e901b5bbc.svg",
@@ -15,11 +15,11 @@
     "static/media/person7.avif": "/littlelemonrestaurant/static/media/person7.c11c4da1f06596b2f1d1.avif",
     "index.html": "/littlelemonrestaurant/index.html",
     "main.4308fef7.css.map": "/littlelemonrestaurant/static/css/main.4308fef7.css.map",
-    "main.75902719.js.map": "/littlelemonrestaurant/static/js/main.75902719.js.map",
+    "main.de6e5e45.js.map": "/littlelemonrestaurant/static/js/main.de6e5e45.js.map",
     "453.4655f5a6.chunk.js.map": "/littlelemonrestaurant/static/js/453.4655f5a6.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.4308fef7.css",
-    "static/js/main.75902719.js"
+    "static/js/main.de6e5e45.js"
   ]
 }
