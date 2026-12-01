@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/littlelemonrestaurant/static/css/main.4308fef7.css",
+    "main.js": "/littlelemonrestaurant/static/js/main.75902719.js",
+    "static/js/453.4655f5a6.chunk.js": "/littlelemonrestaurant/static/js/453.4655f5a6.chunk.js",
+    "static/media/Mario and Adrian A.jpg": "/littlelemonrestaurant/static/media/Mario and Adrian A.7f44c6d6e341a27d14b3.jpg",
+    "static/media/bruchetta.svg": "/littlelemonrestaurant/static/media/bruchetta.29ea078fea3d3120ed22402e901b5bbc.svg",
+    "static/media/greek salad.jpg": "/littlelemonrestaurant/static/media/greek salad.bed423a1fab5b210e347.jpg",
+    "static/media/restauranfood.jpg": "/littlelemonrestaurant/static/media/restauranfood.e8abf5b772b6817189aa.jpg",
+    "static/media/restaurant.jpg": "/littlelemonrestaurant/static/media/restaurant.324d0f99bdf19400a0f7.jpg",
+    "static/media/logo.png": "/littlelemonrestaurant/static/media/logo.2c859235d6c57bb54176.png",
+    "static/media/Logo.svg": "/littlelemonrestaurant/static/media/Logo.6c132dfefa69396bba43f72aa595e62f.svg",
+    "static/media/person2.avif": "/littlelemonrestaurant/static/media/person2.83c3573c6a93f3e124a8.avif",
+    "static/media/person3.jpeg": "/littlelemonrestaurant/static/media/person3.76a6e765513ffbab6494.jpeg",
+    "static/media/person7.avif": "/littlelemonrestaurant/static/media/person7.c11c4da1f06596b2f1d1.avif",
+    "index.html": "/littlelemonrestaurant/index.html",
+    "main.4308fef7.css.map": "/littlelemonrestaurant/static/css/main.4308fef7.css.map",
+    "main.75902719.js.map": "/littlelemonrestaurant/static/js/main.75902719.js.map",
+    "453.4655f5a6.chunk.js.map": "/littlelemonrestaurant/static/js/453.4655f5a6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4308fef7.css",
+    "static/js/main.75902719.js"
+  ]
+}
